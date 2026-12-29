@@ -8,6 +8,6 @@
 - Adjusted for 2024 average inflation (33.24%), real revenue growth is about 21.7%.
 - Converted at CBN annual average exchange rates, dollar revenue fell about 29.3%.
 
-**Report:** [Read the full report (PDF)](YOUR_PDF_LINK_HERE)
+**Report:** [Read the full report (PDF)] https://github.com/zionprincess/osint-portfolio/blob/main/Dangote_Cement_Financial_Claim_Verification_2026.pdf)
 
 **Sources:** Dangote Cement audited FY2024 statements and 2024 annual report; NGX-hosted earnings release; Central Bank of Nigeria 2025 Annual Report and Q2 2024 Economic Report; NBS CPI report (December 2024); World Bank PA.NUS.FCRF.
